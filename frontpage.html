@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC TAC TOE</title>
+    <link rel="icon" href="./titleorg.png" type="image/x-icon">
+    <link rel="stylesheet" href="./frontpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+        <div class="a1">
+            <p class="p1"> Enter Player Name 1</p>
+            <input type="text" id="player1" class="playername1">
+            <p class="p2"> Enter Player Name 2</p>
+            <input type="text" id="player2" class="playername2">
+            <video loop autoplay playsinline muted>
+                <source src="frontback.mp4" type="video/mp4">
+                <source src="frontback.webm" type="video/webm">
+                <source src="frontback.ogg" type="video/ogg">
+                Your browser does not support the video tag.
+            </video>
+           <button onclick="players()">Start Game</button>
+        </div>
+        <script>
+            function players(){
+                 let playername1=document.getElementById("player1").value;
+                 let playername2=document.getElementById("player2").value;
+                 localStorage.setItem("player1",playername1);
+                 localStorage.setItem("player2",playername2);
+                 window.location.href="game.html";  
+            }
+</script>
+</body>
+</html>
